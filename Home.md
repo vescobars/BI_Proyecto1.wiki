@@ -16,9 +16,10 @@ Se decidió trabajar bajo el contexto de salud mental, y se desarrollara el proy
 
 ### Etapa 1
 
-* [Reporte Etapa 1]()
+* [Reporte Etapa 1](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/Proyecto1_Etapa1_BI.pdf)
 * [Video Etapa 1](https://www.youtube.com/watch?v=Ag80zc_j7YM)
-* [Jupyter Notebook, el codigo fuente de la etapa 1](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/Model_Selection.ipynb)
+* [Jupyter Notebook de entendimiento y perfilamiento de datos](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/EntendimientoProcesamientoDeDatos.ipynb)
+* [Jupyter Notebook de la creación y selección de modelos, el codigo fuente de la etapa 1](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/Model_Selection.ipynb)
 * [Datos de prueba etiquetados por Logistic Regresion, nuestro algoritmo elegido.](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/SuicidiosProyectoEtiquetado_lr.csv)
 * [Datos de prueba etiquetados por Naive Bayes.](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/SuicidiosProyectoEtiquetado_nb.csv)
 * [Datos de prueba etiquetados por SVM.](https://github.com/vescobars/BI_Proyecto1/blob/master/docs/etapa1/SuicidiosProyectoEtiquetado_svm.csv)
