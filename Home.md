@@ -2,7 +2,9 @@
 
 ## Integrantes del **Grupo 3**
 Andres Felipe Arias Russi - 201914996
+
 Diego Granada Martínez - 201922383
+
 Verónica Escobar Aristizábal - 201922107
 
 ## Introducción
