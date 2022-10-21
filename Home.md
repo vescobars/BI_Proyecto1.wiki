@@ -12,7 +12,7 @@ Se decidió trabajar bajo el contexto de salud mental, y se desarrollara el proy
 
 ## Entregables
 
-* [Presentación]()
+* [Presentación](https://www.canva.com/design/DAFPo3Fnf_Q/vgABCJa5gEcZ2oBAQ8LEAA/view?utm_content=DAFPo3Fnf_Q&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ### Etapa 1
 
